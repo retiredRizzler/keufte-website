@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="theme-color" content="#0c0a08" />
+<title>Keufté — Turkish street food, Brussels</title>
+<meta name="description" content="Kefta, grilled on lava rock. Two shops in Brussels — Ixelles and Saint-Gilles. Open until 3am." />
+<meta property="og:title" content="Keufté — Turkish street food, Brussels" />
+<meta property="og:description" content="Kefta, grilled on lava rock. Two shops in Brussels. Open until 3am." />
+<meta property="og:image" content="assets/img/hero-sandwich.jpg" />
+<meta name="twitter:card" content="summary_large_image" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;500;600;700;800;900&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+
+<link rel="icon" type="image/png" href="assets/logo/keufte-mark.jpg" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<div class="scroll-progress" aria-hidden="true"></div>
+
+<!-- NAV -->
+<header class="nav" role="banner">
+  <a class="nav-brand" href="index.html" aria-label="Keufté — home">
+    <span class="nav-brand-text">Keufté<span class="dot">.</span></span>
+  </a>
+  <nav class="nav-links" aria-label="Primary">
+    <button type="button" data-open-menu data-lang="en">Menu</button>
+    <button type="button" data-open-menu data-lang="fr">Menu</button>
+    <button type="button" data-open-reserve data-lang="en">Reserve</button>
+    <button type="button" data-open-reserve data-lang="fr">Réserver</button>
+    <div class="lang-toggle" role="group" aria-label="Language">
+      <button type="button" data-lang-btn="en" aria-pressed="true">EN</button>
+      <span class="sep" aria-hidden="true">·</span>
+      <button type="button" data-lang-btn="fr" aria-pressed="false">FR</button>
+    </div>
+  </nav>
+</header>
+
+<main>
+
+<!-- ══════════════════════════════════════════════
+     HERO — real logo as centerpiece
+     ══════════════════════════════════════════════ -->
+<section class="hero" aria-labelledby="hero-heading">
+  <div class="hero-media" aria-hidden="true">
+    <video autoplay muted loop playsinline poster="assets/img/hero-sandwich.jpg">
+      <source src="assets/video/grill.mp4" type="video/mp4" />
+    </video>
+  </div>
+  <div class="hero-grain" aria-hidden="true"></div>
+
+  <div class="hero-stage" aria-hidden="true"></div>
+
+  <div class="hero-foot">
+    <div data-reveal style="--rd:400ms">
+      <h1 id="hero-heading" class="hero-title">
+        <span data-lang="en" class="block">
+          Turkish<br>
+          <span class="accent">street food</span><br>
+          Brussels
+        </span>
+        <span data-lang="fr" class="block">
+          Cuisine<br>
+          <span class="accent">street food</span><br>
+          Bruxelles
+        </span>
+      </h1>
+      <p class="hero-sub">
+        <span data-lang="en">Kefta, grilled on lava rock. Two shops. Open until late.</span>
+        <span data-lang="fr">La kefta, grillée sur pierre. Deux adresses. Ouvert jusque tard.</span>
+      </p>
+    </div>
+    <div class="hero-cta-row" data-reveal style="--rd:620ms">
+      <button type="button" class="btn btn-ember btn-arrow" data-open-menu>
+        <span data-lang="en">See the menu</span>
+        <span data-lang="fr">Voir la carte</span>
+      </button>
+      <button type="button" class="btn btn-outline on-dark btn-arrow" data-open-reserve>
+        <span data-lang="en">Book a table</span>
+        <span data-lang="fr">Réserver</span>
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════
+     INSTAGRAM (moved up — position 2)
+     ══════════════════════════════════════════════ -->
+<section class="insta section-pad" aria-labelledby="insta-heading">
+  <div class="wrap">
+    <div class="insta-head" data-reveal>
+      <div>
+        <span class="kicker">
+          <span data-lang="en">ON INSTAGRAM · @KEUFTE.BE</span>
+          <span data-lang="fr">SUR INSTAGRAM · @KEUFTE.BE</span>
+        </span>
+        <h2 id="insta-heading">
+          <span data-lang="en">What's on the grill this week.</span>
+          <span data-lang="fr">Ce qui est au grill cette semaine.</span>
+        </h2>
+      </div>
+      <a class="btn btn-ember btn-arrow" href="https://www.instagram.com/keufte.be/" target="_blank" rel="noopener">
+        <span data-lang="en">Follow</span>
+        <span data-lang="fr">Suivre</span>
+      </a>
+    </div>
+
+    <div class="insta-grid" data-reveal>
+      <a class="insta-item" href="https://www.instagram.com/keufte.be/" target="_blank" rel="noopener" aria-label="Open on Instagram">
+        <img src="assets/img/hero-sandwich.jpg" alt="Veggie sandwich on terracotta tile" loading="lazy" />
+      </a>
+      <a class="insta-item" href="https://www.instagram.com/keufte.be/" target="_blank" rel="noopener" aria-label="Open on Instagram">
+        <img src="assets/img/grill-kefta.jpg" alt="Kefta on the grill with sauce" loading="lazy" />
+      </a>
+      <a class="insta-item" href="https://www.instagram.com/keufte.be/" target="_blank" rel="noopener" aria-label="Open on Instagram">
+        <img src="assets/img/hands-plate.jpg" alt="Plate held in hands" loading="lazy" />
+      </a>
+      <a class="insta-item" href="https://www.instagram.com/keufte.be/" target="_blank" rel="noopener" aria-label="Open on Instagram">
+        <img src="assets/img/food-table.jpg" alt="Full table" loading="lazy" />
+      </a>
+      <a class="insta-item" href="https://www.instagram.com/keufte.be/" target="_blank" rel="noopener" aria-label="Open on Instagram">
+        <img src="assets/img/soup-bowl.jpg" alt="Lentil soup" loading="lazy" />
+      </a>
+      <a class="insta-item" href="https://www.instagram.com/keufte.be/" target="_blank" rel="noopener" aria-label="Open on Instagram">
+        <img src="assets/img/ayran-stack.jpg" alt="Ayran cups stacked" loading="lazy" />
+      </a>
+    </div>
+
+    <div class="insta-foot" data-reveal>
+      <p class="kicker" style="color:var(--mute)">
+        <span data-lang="en">REAL PHOTOS · NO FILTERS — OR FEW</span>
+        <span data-lang="fr">VRAIES PHOTOS · PRESQUE AUCUN FILTRE</span>
+      </p>
+      <a href="https://www.instagram.com/keufte.be/" target="_blank" rel="noopener" class="kicker" style="color:var(--ember)">@KEUFTE.BE →</a>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════
+     MENU TEASER (compact strip)
+     ══════════════════════════════════════════════ -->
+<section class="menu-teaser section-pad" aria-labelledby="menu-teaser-heading">
+  <div class="wrap">
+    <div class="menu-teaser-compact" data-reveal>
+      <div class="menu-teaser-text">
+        <span class="kicker">
+          <span data-lang="en">SERVED DAILY · 11:30 TILL LATE</span>
+          <span data-lang="fr">TOUS LES JOURS · 11:30 JUSQUE TARD</span>
+        </span>
+        <h2 id="menu-teaser-heading" class="menu-teaser-heading">
+          <span data-lang="en">Menu<span class="dot">.</span></span>
+          <span data-lang="fr">Carte<span class="dot">.</span></span>
+        </h2>
+        <p class="menu-teaser-sub">
+          <span data-lang="en">Halal · Plenty vegan · Géant available</span>
+          <span data-lang="fr">Halal · Beaucoup de vegan · Géant dispo</span>
+        </p>
+      </div>
+      <button type="button" class="btn btn-ember btn-arrow btn-lg" data-open-menu>
+        <span data-lang="en">See the menu</span>
+        <span data-lang="fr">Voir la carte</span>
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════
+     REVIEWS
+     ══════════════════════════════════════════════ -->
+<section class="reviews" aria-labelledby="reviews-heading">
+  <div class="wrap">
+    <div class="reviews-head" data-reveal>
+      <div>
+        <span class="kicker" style="color:var(--ember)">
+          <span data-lang="en">WHAT PEOPLE SAY</span>
+          <span data-lang="fr">CE QU'ON EN DIT</span>
+        </span>
+        <h2 id="reviews-heading" style="margin-top:10px">
+          <span data-lang="en">4.7 <span class="reviews-score-stars">★★★★★</span></span>
+          <span data-lang="fr">4,7 <span class="reviews-score-stars">★★★★★</span></span>
+        </h2>
+      </div>
+      <div class="reviews-score">
+        <span class="reviews-score-sub">
+          <span data-lang="en">577 GOOGLE REVIEWS · BRUZZ FEATURE</span>
+          <span data-lang="fr">577 AVIS GOOGLE · REPORTAGE BRUZZ</span>
+        </span>
+      </div>
+    </div>
+
+    <div class="reviews-list">
+      <article class="review-card" data-reveal>
+        <p class="review-quote">
+          <span data-lang="en">Best kefta sandwich in Brussels. Not even close.</span>
+          <span data-lang="fr">Le meilleur sandwich kefta de Bruxelles. Sans contestation.</span>
+        </p>
+        <p class="review-source">Google · ★★★★★</p>
+      </article>
+
+      <article class="review-card" data-reveal style="--rd:120ms">
+        <p class="review-quote">
+          <span data-lang="en">Our sandwiches have no sauce by default.</span>
+          <span data-lang="fr">Nos sandwichs sont sans sauce par défaut.</span>
+        </p>
+        <p class="review-source">BRUZZ · <span data-lang="en">video feature</span><span data-lang="fr">reportage vidéo</span></p>
+      </article>
+
+      <article class="review-card" data-reveal style="--rd:240ms">
+        <p class="review-quote">
+          <span data-lang="en">Open till 3am when everything else is closed. Saves many nights.</span>
+          <span data-lang="fr">Ouvert jusqu'à 3h quand tout est fermé. Sauveur de soirée.</span>
+        </p>
+        <p class="review-source">Google · ★★★★★</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════
+     PLACES + BOOK
+     ══════════════════════════════════════════════ -->
+<section class="places section-pad" aria-labelledby="places-heading">
+  <div class="wrap">
+    <div class="places-head" data-reveal>
+      <span class="kicker">
+        <span data-lang="en">TWO SHOPS · BRUSSELS</span>
+        <span data-lang="fr">DEUX ADRESSES · BRUXELLES</span>
+      </span>
+      <h2 id="places-heading">
+        <span data-lang="en">Walk in. <span class="accent">Or call.</span></span>
+        <span data-lang="fr">Passez. <span class="accent">Ou appelez.</span></span>
+      </h2>
+    </div>
+
+    <div class="places-grid">
+      <article class="place-card" data-place="ixelles" data-reveal>
+        <div class="place-top">
+          <span class="place-num">01</span>
+          <span class="place-badge">
+            <span data-lang="en">Flagey</span>
+            <span data-lang="fr">Flagey</span>
+          </span>
+        </div>
+        <div class="place-info">
+          <h3 class="place-name">Ixelles</h3>
+          <p class="place-address">Rue de la Brasserie 111</p>
+          <p class="place-city">1050 Ixelles</p>
+          <div class="place-actions">
+            <a class="place-link" href="https://maps.google.com/?q=Rue+de+la+Brasserie+111+1050+Ixelles" target="_blank" rel="noopener">
+              <span data-lang="en">Directions →</span>
+              <span data-lang="fr">Itinéraire →</span>
+            </a>
+            <a class="place-link" href="tel:+32493309090">0493 30 90 90 →</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="place-card" data-place="saint-gilles" data-reveal style="--rd:140ms">
+        <div class="place-top">
+          <span class="place-num">02</span>
+          <span class="place-badge">
+            <span data-lang="en">Alsemberg</span>
+            <span data-lang="fr">Alsemberg</span>
+          </span>
+        </div>
+        <div class="place-info">
+          <h3 class="place-name">Saint-Gilles</h3>
+          <p class="place-address">Chaussée d'Alsemberg 168</p>
+          <p class="place-city">1060 Saint-Gilles</p>
+          <div class="place-actions">
+            <a class="place-link" href="https://maps.google.com/?q=Chauss%C3%A9e+d%27Alsemberg+168+1060+Saint-Gilles" target="_blank" rel="noopener">
+              <span data-lang="en">Directions →</span>
+              <span data-lang="fr">Itinéraire →</span>
+            </a>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <div class="hours" data-reveal>
+      <div class="hours-head">
+        <span class="hours-label">
+          <span data-lang="en">HOURS · BOTH SHOPS</span>
+          <span data-lang="fr">HORAIRES · LES DEUX</span>
+        </span>
+        <span class="hours-status" data-hours-status>
+          <span data-lang="en">open now</span>
+          <span data-lang="fr">ouvert</span>
+        </span>
+      </div>
+      <div class="hours-rows">
+        <div class="hours-row" data-hours-row="0,1,2,3">
+          <span class="hours-row-day">
+            <span data-lang="en">Mon – Thu</span>
+            <span data-lang="fr">Lun – Jeu</span>
+          </span>
+          <span class="hours-row-time">11:30 — 03:00</span>
+        </div>
+        <div class="hours-row" data-hours-row="5,6">
+          <span class="hours-row-day">
+            <span data-lang="en">Fri – Sat</span>
+            <span data-lang="fr">Ven – Sam</span>
+          </span>
+          <span class="hours-row-time">11:30 — 04:30</span>
+        </div>
+        <div class="hours-row" data-hours-row="0">
+          <span class="hours-row-day">
+            <span data-lang="en">Sun</span>
+            <span data-lang="fr">Dim</span>
+          </span>
+          <span class="hours-row-time">11:30 — 03:00</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="book" data-reveal>
+      <div>
+        <span class="kicker" style="color:var(--sunburn)">
+          <span data-lang="en">GROUPS 6+</span>
+          <span data-lang="fr">GROUPES 6+</span>
+        </span>
+        <h3 style="margin-top:10px">
+          <span data-lang="en">Coming <span class="accent">with the crew</span>?</span>
+          <span data-lang="fr">Vous venez <span class="accent">en bande</span> ?</span>
+        </h3>
+        <p class="book-sub">
+          <span data-lang="en">Book a table for six or more. Smaller groups, just walk in — we'll make space.</span>
+          <span data-lang="fr">Réservez une table pour six ou plus. Moins nombreux ? Passez directement — on fait de la place.</span>
+        </p>
+      </div>
+      <button type="button" class="btn btn-sun btn-arrow btn-lg" data-open-reserve>
+        <span data-lang="en">Book a table</span>
+        <span data-lang="fr">Réserver</span>
+      </button>
+    </div>
+
+    <div class="order" data-reveal>
+      <p class="order-text">
+        <strong><span data-lang="en">CAN'T COME IN?</span><span data-lang="fr">PAS SUR PLACE ?</span></strong>
+        <span style="display:block;margin-top:4px">
+          <span data-lang="en">Delivery the usual way.</span>
+          <span data-lang="fr">Livraison comme d'hab.</span>
+        </span>
+      </p>
+      <a class="btn btn-outline on-dark btn-arrow" href="https://www.ubereats.com/be-en/store/keufte/VlKpZczYUx-7TFsSCE4eIA" target="_blank" rel="noopener">Uber Eats</a>
+      <a class="btn btn-outline on-dark btn-arrow" href="https://deliveroo.be/en/search?q=keufte" target="_blank" rel="noopener">Deliveroo</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ══════════════════════════════════════════════
+     FOOTER (slim)
+     ══════════════════════════════════════════════ -->
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-mega" aria-hidden="true">KEUFTÉ</div>
+    <div class="footer-meta">
+      <span>© 2026 Keufté · Brussels</span>
+      <span class="footer-socials">
+        <a href="https://www.instagram.com/keufte.be/" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://www.ubereats.com/be-en/store/keufte/VlKpZczYUx-7TFsSCE4eIA" target="_blank" rel="noopener">Uber Eats</a>
+        <a href="https://deliveroo.be/en/search?q=keufte" target="_blank" rel="noopener">Deliveroo</a>
+      </span>
+      <span class="footer-credit">
+        <span data-lang="en">Site by <a href="http://lesscap.tech" target="_blank" rel="noopener">lesscap.tech</a></span>
+        <span data-lang="fr">Site par <a href="http://lesscap.tech" target="_blank" rel="noopener">lesscap.tech</a></span>
+        <small class="footer-credit-sub">web agency</small>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<!-- ══════════════════════════════════════════════
+     MENU MODAL
+     ══════════════════════════════════════════════ -->
+<div class="modal modal-menu" id="menu-modal" role="dialog" aria-modal="true" aria-labelledby="menu-modal-title">
+  <div class="modal-backdrop" data-close-menu></div>
+  <div class="modal-panel modal-panel-wide">
+    <button type="button" class="modal-close" data-close-menu aria-label="Close menu">×</button>
+    <div data-menu-full id="menu-modal-title">
+      <!-- printed menu card injected by JS -->
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════════════
+     RESERVE MODAL
+     ══════════════════════════════════════════════ -->
+<div class="modal" id="reserve-modal" role="dialog" aria-modal="true" aria-labelledby="reserve-modal-title">
+  <div class="modal-backdrop" data-close-reserve></div>
+  <div class="modal-panel">
+    <button type="button" class="modal-close" data-close-reserve aria-label="Close">×</button>
+
+    <header class="modal-head">
+      <span class="kicker" style="color:var(--ember)">
+        <span data-lang="en">RESERVE · GROUPS 6+</span>
+        <span data-lang="fr">RÉSERVER · GROUPES 6+</span>
+      </span>
+      <h2 id="reserve-modal-title">
+        <span data-lang="en">Book a table for <span class="accent">the crew</span>.</span>
+        <span data-lang="fr">Une table pour <span class="accent">toute la bande</span>.</span>
+      </h2>
+      <p>
+        <span data-lang="en">Six or more. Smaller groups — just walk in.</span>
+        <span data-lang="fr">Six ou plus. Moins nombreux ? Passez directement.</span>
+      </p>
+    </header>
+
+    <form class="reserve-form" data-reserve-form novalidate>
+      <fieldset class="form-step">
+        <legend class="form-step-label">
+          <span data-lang="en">01 · Which shop?</span>
+          <span data-lang="fr">01 · Où ?</span>
+        </legend>
+        <div class="form-radio-group">
+          <label class="form-radio">
+            <input type="radio" name="location" value="ixelles" required />
+            <div class="form-radio-title">Ixelles</div>
+            <div class="form-radio-sub">Flagey · Brasserie 111</div>
+          </label>
+          <label class="form-radio">
+            <input type="radio" name="location" value="saint-gilles" required />
+            <div class="form-radio-title">Saint-Gilles</div>
+            <div class="form-radio-sub">Alsemberg 168</div>
+          </label>
+        </div>
+        <p class="form-field-error"></p>
+      </fieldset>
+
+      <fieldset class="form-step">
+        <legend class="form-step-label">
+          <span data-lang="en">02 · When?</span>
+          <span data-lang="fr">02 · Quand ?</span>
+        </legend>
+        <div class="form-grid-2">
+          <div class="form-field">
+            <label for="r-date">
+              <span data-lang="en">Date</span>
+              <span data-lang="fr">Date</span>
+            </label>
+            <input id="r-date" type="date" name="date" required />
+            <span class="form-field-error"></span>
+          </div>
+          <div class="form-field">
+            <label for="r-time">
+              <span data-lang="en">Time</span>
+              <span data-lang="fr">Heure</span>
+            </label>
+            <select id="r-time" name="time" required>
+              <option value="">—</option>
+              <option value="12:00">12:00</option>
+              <option value="13:00">13:00</option>
+              <option value="14:00">14:00</option>
+              <option value="19:00">19:00</option>
+              <option value="19:30">19:30</option>
+              <option value="20:00" selected>20:00</option>
+              <option value="20:30">20:30</option>
+              <option value="21:00">21:00</option>
+              <option value="21:30">21:30</option>
+              <option value="22:00">22:00</option>
+              <option value="23:00">23:00</option>
+            </select>
+            <span class="form-field-error"></span>
+          </div>
+        </div>
+      </fieldset>
+
+      <fieldset class="form-step">
+        <legend class="form-step-label">
+          <span data-lang="en">03 · How many?</span>
+          <span data-lang="fr">03 · Combien ?</span>
+        </legend>
+        <div class="party-counter">
+          <button type="button" data-party-minus aria-label="Fewer">−</button>
+          <span class="party-value num" data-party-value>6</span>
+          <button type="button" data-party-plus aria-label="More">+</button>
+          <input type="hidden" name="party" value="6" />
+        </div>
+        <p class="party-note">
+          <span data-lang="en">6 to 12. Over 12 — call us.</span>
+          <span data-lang="fr">Entre 6 et 12. Au-delà, appelez-nous.</span>
+        </p>
+      </fieldset>
+
+      <fieldset class="form-step">
+        <legend class="form-step-label">
+          <span data-lang="en">04 · Who's it for?</span>
+          <span data-lang="fr">04 · Pour qui ?</span>
+        </legend>
+        <div class="form-grid-2">
+          <div class="form-field">
+            <label for="r-name"><span data-lang="en">Name</span><span data-lang="fr">Nom</span></label>
+            <input id="r-name" type="text" name="name" autocomplete="name" required />
+            <span class="form-field-error"></span>
+          </div>
+          <div class="form-field">
+            <label for="r-phone"><span data-lang="en">Phone</span><span data-lang="fr">Téléphone</span></label>
+            <input id="r-phone" type="tel" name="phone" autocomplete="tel" required />
+            <span class="form-field-error"></span>
+          </div>
+        </div>
+        <div class="form-field">
+          <label for="r-email"><span data-lang="en">Email</span><span data-lang="fr">Email</span></label>
+          <input id="r-email" type="email" name="email" autocomplete="email" required />
+          <span class="form-field-error"></span>
+        </div>
+      </fieldset>
+
+      <div class="form-actions">
+        <p class="kicker" style="color:var(--mute)">
+          <span data-lang="en">DEMO · NO REAL EMAIL SENT</span>
+          <span data-lang="fr">DÉMO · AUCUN EMAIL ENVOYÉ</span>
+        </p>
+        <button type="submit" class="btn btn-ember btn-arrow btn-lg" data-submit>
+          <span data-lang="en">Hold my table</span>
+          <span data-lang="fr">Gardez-moi la table</span>
+        </button>
+      </div>
+    </form>
+
+    <div class="reserve-success" data-reserve-success hidden></div>
+  </div>
+</div>
+
+<script src="data.js" defer></script>
+<script src="main.js" defer></script>
+</body>
+</html>
